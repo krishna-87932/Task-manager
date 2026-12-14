@@ -226,6 +226,7 @@ function Dashboard() {
 
       <header className="dashboard-header">
         <h2>Todo App</h2>
+        <span>Created By: <a href="https://github.com/krishna-87932">Krishna-87932</a> github</span>
 
         <button className="logout-btn" onClick={handleLogout}>
           Logout
